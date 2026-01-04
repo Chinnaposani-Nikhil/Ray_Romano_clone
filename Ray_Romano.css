@@ -1,0 +1,642 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+   
+}
+nav{
+    height: 940px;
+    background-image:  url('./img/bg-1.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 100%;
+  
+}
+nav>article{
+    display: flex;
+    gap: 100px;
+    background: scroll;
+    
+
+}
+nav>article>div{
+    /* border: 2px solid gray; */
+    height: 160px;
+    margin-top: 5px;
+    display: flex;
+    width: 100%;
+    justify-content:space-evenly;
+    align-items: center;
+    gap: 490px;
+    color: black;
+    background-color: white;
+    /* background: scroll; */
+
+}
+nav img{
+    /* border: 2px solid green; */
+    height: 100px;
+   
+   
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+   
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-family: proxima-nova;
+    font-size: .80em;
+    font-weight: 600;
+    /* text-transform: uppercase; */
+    font-style: normal;
+    letter-spacing: 2.5px;
+    text-decoration: none;
+    /* line-height: 2em; */
+    background: scroll;
+}
+nav a:hover{
+    color: #5351516e;
+}
+nav>section{
+    /* border: 2px solid red; */
+    height: 400px;
+   /* width: 1900px; */
+    text-decoration: none;
+    max-width: 1200px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background: scroll;
+}
+
+nav>section>div>h1{
+    /* border: 2px solid green; */
+    height: 80px;
+    font-family: futura-pt;
+    font-size: 1.8em;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    color: #171717;
+    background-color: rgba(255, 255, 255, .83);
+    text-align: center;
+    padding: 20px;
+    width: 700px;
+    /* background: scroll; */
+}
+nav>section>div>p{
+    /* border: 2px solid gold; */
+    height: 80px;
+    /* text-align: center; */
+    font-family: proxima-nova;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16.8px;
+    letter-spacing: 0px;
+    line-height: 1.6em;
+    color: #171717;
+    background-color: rgba(255, 255, 255, .83);
+    padding: 20px;
+    width: 800px;
+    /* background: scroll; */
+}
+main{
+    /* border: 2px solid red; */
+    background-image: url('./img/bg-2.jpg' );
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+
+    height: 800px;
+    
+
+    /* width: 2100px; */
+}
+main>section{
+    height: 400px;
+    background-color: white;
+    
+   
+}
+main>section>div{
+    /* border: 2px solid red; */
+    display: flex;
+    /* max-width: 1200px; */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+main h1{
+    /* border: 2px solid gray; */
+    height: 60px;
+    font-family: proxima-nova;
+    font-size: 28px;
+    font-weight: 500;
+    text-transform: uppercase;
+    /* letter-spacing: 7px; */
+    color: #171717;
+    text-align: center;
+    padding: 20px;
+    width: 990px;
+    text-align: left;
+    
+}
+main p{
+    /* border: 2px solid purple; */
+    height:200px;
+    /* text-align: center; */
+    font-family: proxima-nova;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 17px;
+    letter-spacing: 0px;
+    line-height: 1.8em;
+    color: #171717;
+    
+    padding: 20px;
+    width: 990px;
+   
+}
+main>#sub{
+    /* border: 2px solid red; */
+    /* background-color: rgba(255, 255, 255, .83); */
+    height: 200px;
+    padding: 80px;
+}
+main>#sub>h1{
+    /* border: 2px solid gray; */
+    height: 115px;
+    font-family: futura-pt;
+    font-size: 1.8em;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    color: #171717;
+    background-color: rgba(255, 255, 255, 0.479);
+    width: 900px;
+
+}
+.mp{
+    /* border: 2px solid red; */
+    background-image: url('./img/bg-3.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 845px;
+}
+.mp>section{
+    height: 400px;
+    background-color: white;
+}
+.mp>section>div{
+    /* border: 2px solid green; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.mp>section>div>h2{
+     /* border: 2px solid gray; */
+     height: 50px;
+     font-family: proxima-nova;
+     font-size: 17.8px;
+     font-weight: 300;
+     text-transform: uppercase;
+     color: #171717;
+     text-align: center;
+     padding: 20px;
+     width: 950px;
+     text-align: left;
+}
+.mp>section>div>span{
+     /* border: 2px solid purple; */
+     height:200px;
+     font-family: proxima-nova;
+     font-style: normal;
+     font-weight: 400;
+     font-size: 15px;
+     letter-spacing: 0px;
+     /* line-height: 1.8em; */
+     color: #171717;
+     padding: 20px;
+     width: 950px;
+}
+.mp>#sub1{
+    height: 200px;
+    padding: 80px;
+}
+.mp>#sub1>h1{
+    height: 80px;
+    font-family: futura-pt;
+    font-size: 32.9px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    padding: 20px;
+    color: #171717;
+    background-color: rgba(255, 255, 255, 0.479);
+    width: 270px;
+}
+#p3{
+    background-image: url('./img/bg-4.jpeg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+
+    height: 850px;
+    
+}
+#p3>section{
+    height: 400px;
+    background-color: white;
+   
+}
+#p3>section>div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#p3>section>div>h2{
+    height: 40px;
+    font-family: proxima-nova;
+    font-size: 19.8px;
+    font-weight: 300;
+    text-transform: uppercase;
+    color: #171717;
+    text-align: center;
+    padding: 20px;
+    width: 950px;
+    text-align: left;
+}
+#p3>section>div>span{
+    height:80px;
+    font-family: proxima-nova;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 0px;
+    /* line-height: 1.8em; */
+    color: #171717;
+    padding: 20px;
+    width: 950px;
+}
+#p3>section>div>p{
+    font-family: proxima-nova;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 0px;
+    /* line-height: 1.8em; */
+    color: #171717;
+    padding: 20px;
+    width: 950px;
+
+}
+#p3>#sub2{
+    height: 200px;
+    padding: 80px;
+}
+#p3>#sub2>h1{
+    height: 80px;
+    font-family: futura-pt;
+    font-size: 32.9px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    padding: 20px;
+    color: #171717;
+    background-color: rgba(255, 255, 255, 0.629);
+    width: 370px;
+}
+#p4{
+    background-image: url('./img/bg-5.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 1250px;
+}
+#p4>section{
+    height: 500px;
+    background-color: white;
+   
+}
+#p4>section>div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#p4>section>div>h2{
+    height: 40px;
+    font-family: proxima-nova;
+    font-size: 19.8px;
+    font-weight: 300;
+    text-transform: uppercase;
+    color: #171717;
+    text-align: center;
+    padding: 20px;
+    width: 950px;
+    text-align: left;
+}
+#p4>section>div>p{
+    font-family: proxima-nova;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 0px;
+    /* line-height: 1.8em; */
+    color: #171717;
+    padding: 20px;
+    width: 950px;
+
+}
+#p4>#sub3{
+    height: 200px;
+    padding: 80px;
+}
+#p4>#sub3>h1{
+    height: 80px;
+    font-family: futura-pt;
+    font-size: 32.9px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    padding: 20px;
+    color: #171717;
+    background-color: rgba(255, 255, 255, 0.629);
+    width: 250px;
+}
+
+
+#ls>div{
+    /* border: 2px solid purple; */
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+#ls article>ol{
+    /* border: 2px solid yellow; */
+    list-style: none;
+    width: 900px;
+     display: grid;
+     grid-template-columns: 280px 280px 280px;
+     grid-template-rows: 280px 280px 280px;
+    
+}
+#ls ol li{
+    /* border: 2px solid purple; */
+    height: 90px;
+    width: 300px;
+    background-color: white;
+}
+#ls ol li img{
+    /* border: 2px solid red; */
+    padding: 20px;
+    height: 250px;
+    width: 290px;
+
+}
+#ls ol li>a{
+    /* border: 2px solid green; */
+    text-decoration: none;
+    color: #000;
+}
+#ls ol li p{
+    /* border: 2px solid red; */
+    text-align: center;
+}
+footer{
+    /* border: 2px solid red; */
+    height: 300px;
+    background-color: #171717;
+    color: white;
+}
+
+footer>#one{
+    /* border: 2px solid green; */
+    height: 400px;
+    /* background-color: #000; */
+}
+footer>#one a{
+    /* border: 2px solid green; */
+    text-align: center;
+   scroll-behavior: unset;
+   position: relative;
+}
+footer>#one button{
+    text-align: center;
+    height: 50px;
+    width: 50px;
+    scroll-behavior: unset;
+    border: white;
+    border-radius: 50%;
+    margin-left: 700px;
+    position: absolute;
+   
+    bottom: 0.5px;
+    cursor: pointer;
+    background-color: white;
+    
+}   
+footer>#one span{
+    text-align: center;
+    scroll-behavior: unset;
+}
+ #down{
+    /* height: 2px; */
+    margin-left: 700px;
+}
+#down a{
+    text-align: center;
+   scroll-behavior: unset;
+   position: relative;
+}
+
+#down button{
+    text-align: center;
+    height: 44px;
+    width: 60px;
+    scroll-behavior: unset;
+    border: white;
+    border-radius: 50%;
+    /* margin-left: 700px; */
+    position: absolute;
+    
+    bottom: 0.001px;
+    cursor: pointer;
+    background-color: white;
+    
+}
+
+footer aside{
+    /* border: 2px solid gold; */
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* background-color: black; */
+    /* width: 900px; */
+}
+footer aside>img{
+    /* border: 2px solid green; */
+    height: 30px;
+    width: 30px;
+   background-color: white;
+   border-radius: 50%;
+   
+    
+}
+
+footer aside>div{
+    display: flex;
+    gap: 60px;
+    /* background-color: #000; */
+    /* color: white; */
+}
+footer #sec{
+    /* border: 2px solid red; */
+    height: 100px;
+    background-color: white;
+}
+
+
+/* ===============================
+   RESPONSIVE MEDIA QUERIES
+   =============================== */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+section, article, div {
+  max-width: 100%;
+}
+/*  Mobile phones */
+@media (max-width: 600px) {
+
+  nav {
+    height: auto;
+    background-attachment: scroll;
+  }
+
+  nav > article > div {
+    flex-direction: column;
+    gap: 20px;
+    height: auto;
+    padding: 10px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  nav img {
+    height: 70px;
+  }
+
+  nav > section {
+    padding: 20px;
+    text-align: center;
+  }
+
+  nav > section > div > h1,
+  nav > section > div > p {
+    width: 100%;
+    font-size: 1em;
+  }
+
+  main, .mp, #p3, #p4 {
+    height: auto;
+    background-attachment: scroll;
+  }
+
+  main h1,
+  main p,
+  .mp h2,
+  .mp span,
+  #p3 h2,
+  #p3 p,
+  #p4 h2,
+  #p4 p {
+    width: 100%;
+    text-align: left;
+  }
+
+  #ls article > ol {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  footer>#one button,
+  #down button {
+    margin-left: 0;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  footer aside {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 900px) {
+
+  nav > article > div {
+    gap: 40px;
+  }
+
+  nav > section > div > h1,
+  nav > section > div > p {
+    width: 90%;
+  }
+
+  main h1,
+  main p,
+  .mp h2,
+  .mp span,
+  #p3 h2,
+  #p3 p,
+  #p4 h2,
+  #p4 p {
+    width: 90%;
+  }
+
+  #ls article > ol {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* Laptops & Desktops */
+@media (min-width: 901px) {
+
+  nav > article > div {
+    flex-direction: row;
+  }
+
+  #ls article > ol {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
